@@ -1,0 +1,8 @@
+import ContactForm from "@/components/ContactForm";
+import FAQ from "@/components/FAQ";
+import PageHero from "@/components/PageHero";
+import SectionHeading from "@/components/SectionHeading";
+import { Mail, Phone, Pin } from "@/components/Icons";
+import { faqs, imageBank } from "@/lib/data";
+export const metadata={title:"Contact"};
+export default function ContactPage(){return <><PageHero eyebrow="Talk to the Sparkrive crew" title="Questions? Start your engines." copy="Planning a race day, a team event or a first visit? We will help you find the right grid." image={imageBank.corporate}/><section className="section"><div className="container contact-layout"><ContactForm/><div><div className="map-card" style={{backgroundImage:`url(${imageBank.track})`}}><div className="map-label"><strong>Visit Sparkrive.</strong><span>18 Victory Lane, City Centre</span></div></div><div className="contact-details"><div className="contact-detail"><Pin/><div><strong>Track location</strong><span>18 Victory Lane, City Centre<br/>Easy parking outside the main paddock entrance.</span></div></div><div className="contact-detail"><Phone/><div><strong>Call race control</strong><span>+1 (555) 014-SPARKRIVE<br/>Mon–Thu 12 PM–10 PM · Fri–Sun 10 AM–12 AM</span></div></div><div className="contact-detail"><Mail/><div><strong>Send an email</strong><span>race@sparkrivekarting.com<br/>Corporate events: groups@sparkrivekarting.com</span></div></div></div></div></div></section><section className="section section-alt"><div className="container faq-wrap"><SectionHeading eyebrow="Useful before you visit" title="A few fast answers."/><FAQ items={faqs.slice(0,3)}/></div></section></>}
